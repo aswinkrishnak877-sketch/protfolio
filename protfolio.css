@@ -186,8 +186,8 @@ nav{
 
 
 .about-img img{
-    width: 320px;
-    height: 320px;
+    width: 400px;
+    height: 400px;
 
     object-fit: cover;
 
@@ -196,7 +196,11 @@ nav{
     box-shadow: 0 15px 35px rgba(0,0,0,0.2);
 
     animation: floatImg 4s ease-in-out infinite;
+
 }
+
+
+    
 
 
 .about-text{
@@ -291,7 +295,7 @@ nav{
 }
 
 
-@media (max-width: 768px){
+@media (max-width: 600px){
 
     .hero{
         flex-direction: column;
