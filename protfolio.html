@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init("Jo5JzLbB5eF_TK3aS");
+   })();
+</script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="protfolio.css">
+
+   
+    <style>
+        html{
+            scroll-behavior: smooth;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+<nav>
+    <div class="logo">AK</div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skill</a></li>
+        <li><a href="#projects">Project</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+
+<section class="hero" id="home">
+
+    
+
+    <div class="hero-text">
+        <h1>Aswin Krishna</h1>
+       <h1 class="typing">Frontend Developer.</h1>
+        <p>I like to craft solid and scalable frontend products with great user experiences.</p>
+    </div>
+
+    <div class="social-icons">
+    <a href="https://www.linkedin.com/in/aswin-krishna-052352363" target="_blank">
+        <i class="fa-brands fa-linkedin"></i>
+    </a>
+
+   <a href="https://github.com/aswinkrishnak877-sketch" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-github"></i>
+    </a>
+</div>
+
+    <div class="hero-img">
+        <img src="Protfolio.jpeg" alt="profile">
+    </div>
+
+</section>
+
+
+<section class="about" id="about">
+
+    <div class="about-container">
+
+        <div class="about-img">
+            <img src="Protfolio.jpeg" alt="about image">
+        </div>
+
+        <div class="about-text">
+
+            <h2>About Me</h2>
+
+            <p>
+                I'm Aswin Krishna, a passionate frontend developer and BCA graduate focused on creating modern, responsive, and user-friendly websites.
+            </p><br>    
+
+            <p>
+                I enjoy building clean UI designs, adding animations, and turning creative ideas into real web experiences using HTML, CSS, and JavaScript.
+            </p><br>
+
+            <button>Download CV</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="skills">
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills-container">
+
+      
+        <div class="left-skills">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            
+        </div>
+
+       
+        <div class="right-skills">
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">Python</div>
+        </div>
+
+    </div>
+</section>
+
+<section class="projects" id="projects">
+
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3 class="project-title">Portfolio Website</h3>
+            <p>My personal responsive portfolio built using HTML, CSS and animations.</p>
+            <a href="#" target="_blank">View Project</a>
+        </div>
+
+        <div class="project-card featured">
+            <h3 class="project-title">LumenPath</h3>
+            <p>AI Career Guide App that helps students choose paths and learn skills.</p>
+            <a href="#" target="_blank">View Project</a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Let's Work Together</h2>
+
+    <p class="contact-subtext">
+        Have a project idea, collaboration, or opportunity?  
+        Feel free to reach out — I’m always open to discussing new ideas.
+    </p>
+
+    <div class="contact-container">
+
+      
+        <div class="contact-card">
+
+            <h3>Contact Details</h3>
+
+            <p><b>Name:</b> Aswin Krishna</p>
+            <p><b>Email:</b> aswin@example.com</p>
+            <p><b>Location:</b> Kerala, India</p>
+
+            <div class="contact-links">
+                <a href="https://www.linkedin.com/in/aswin-krishna-052352363" target="_blank">LinkedIn</a>
+                <a href="https://github.com/aswinkrishnak877-sketch" target="_blank">GitHub</a>
+            </div>
+
+        </div>
+
+        
+        <form id="contact-form" class="contact-form">
+
+    <input type="text" id="name" class="input" placeholder="Your Name" required>
+
+    <input type="email" id="email" class="input" placeholder="Your Email" required>
+
+    <textarea id="message" class="input" placeholder="Your Message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+
+</form>
+
+    </div>
+
+</section>
+
+<script src="protofolio.js"></script>
+</body>
+</html>
